@@ -30,5 +30,3 @@
 - AntV
 - OpenLayers
 - Cesium
-
-[![GitHub Roast](https://ghfind.com/api/card/photino?theme=light&variant=path&qr=1)](https://ghfind.com/u/photino?ref=badge)
